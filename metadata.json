@@ -1,0 +1,6 @@
+{
+  "name": "YTInsight",
+  "description": "AI-powered YouTube analytics platform for Pakistani creators styled with a modern Bento Grid aesthetic, featuring deep SEO auditing, viral predictions, competitor benchmarking, and bilingual Roman Urdu/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
